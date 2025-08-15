@@ -1,0 +1,5 @@
+# In: ~/.gemini/commands/prd/init.toml
+# Invoked via: /prd:init FILENAME.md
+
+description = "Generates a initial file for PRD."
+prompt = "สร้าง template เพื่อสร้าง Feature File โดยใช้ @PRD/templates/Feature.md โดย output คือ /PRD/Features/{{args}}."
